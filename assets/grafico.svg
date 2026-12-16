@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="404" viewBox="0 0 760 404" font-family="Verdana, Geneva, sans-serif">
+<rect width="760" height="404" fill="#ffffff"/>
+<rect width="760" height="14" fill="#b3261e"/>
+<rect y="14" width="760" height="8" fill="#14509e"/>
+<text x="380" y="52" text-anchor="middle" font-size="19" font-weight="bold" fill="#1c2733">Idade de cada passo × limite de 90 dias</text>
+<text x="380" y="72" text-anchor="middle" font-size="12" fill="#5a6b7a">Banco primário fora do ar · referência 2026-12-15 · nota 39/100 (arriscado)</text>
+<text x="200" y="104" text-anchor="end" font-size="13" fill="#1c2733">confirmar-alerta</text>
+<rect x="210" y="84" width="33" height="30" fill="#14509e"/>
+<text x="251" y="104" font-size="13" fill="#1c2733">14 dias</text>
+<text x="200" y="150" text-anchor="end" font-size="13" fill="#1c2733">isolar-primario</text>
+<rect x="210" y="130" width="369" height="30" fill="#d97706"/>
+<text x="587" y="150" font-size="13" fill="#1c2733">158 dias</text>
+<text x="200" y="196" text-anchor="end" font-size="13" fill="#1c2733">promover-replica</text>
+<rect x="210" y="176" width="420" height="30" fill="#b3261e"/>
+<text x="218" y="196" font-size="13" font-weight="bold" fill="#ffffff">nunca executado</text>
+<text x="200" y="242" text-anchor="end" font-size="13" fill="#1c2733">redirecionar-app</text>
+<rect x="210" y="222" width="58" height="30" fill="#14509e"/>
+<text x="276" y="242" font-size="13" fill="#1c2733">25 dias</text>
+<text x="200" y="288" text-anchor="end" font-size="13" fill="#1c2733">validar-escrita</text>
+<rect x="210" y="268" width="12" height="30" fill="#14509e"/>
+<text x="230" y="288" font-size="13" fill="#1c2733">5 dias</text>
+<text x="200" y="334" text-anchor="end" font-size="13" fill="#1c2733">comunicar-status</text>
+<rect x="210" y="314" width="245" height="30" fill="#d97706"/>
+<text x="463" y="334" font-size="13" fill="#1c2733">105 dias</text>
+<line x1="420" y1="76" x2="420" y2="348" stroke="#b3261e" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="420" y="372" text-anchor="middle" font-size="12" font-weight="bold" fill="#b3261e">limite 90 dias</text>
+</svg>
