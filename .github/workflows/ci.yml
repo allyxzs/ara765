@@ -1,0 +1,20 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Testes, demo e gráfico
+        run: |
+          chmod +x bin/ara765
+          ./bin/ara765 --version
+          node --test tests/*.test.ts
+          ./bin/ara765 demo
+          ./bin/ara765 grafico > /tmp/ara765-grafico.svg
+          diff assets/grafico.svg /tmp/ara765-grafico.svg
+          ./bin/ara765 validar exemplo/runbook.json
+          ./bin/ara765 executar exemplo/runbook.json
